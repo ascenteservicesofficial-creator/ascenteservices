@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ascenteservices.org/sitemap.xml
