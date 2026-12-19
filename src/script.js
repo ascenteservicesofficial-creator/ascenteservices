@@ -1,0 +1,1 @@
+document.querySelectorAll('#enquiry').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f);const m='Hello Ascent E-Services, my name is '+d.get('name')+'. Phone: '+d.get('phone')+'. Interested in: '+d.get('service')+'. Requirement: '+d.get('message');window.open('https://wa.me/917455051025?text='+encodeURIComponent(m),'_blank')}));
